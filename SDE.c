@@ -118,7 +118,6 @@ void solution(float *matrix, float total_time, float h, float number){
     
     int j,k;
 
-        	
 	for (j=0; j<=total_time;j++){
 		
 //		printf("%lf,%lf,%lf\n",x_10,y_10,y_20);	
@@ -138,7 +137,3 @@ void solution(float *matrix, float total_time, float h, float number){
     }
 	return 0;
 }
-
-
-
-
